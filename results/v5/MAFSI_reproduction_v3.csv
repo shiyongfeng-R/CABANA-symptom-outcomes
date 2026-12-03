@@ -1,0 +1,13 @@
+"arm","N","mean","stage","min_items"
+"Ablation",1069,11.7866608757628,"Baseline",5
+"Drug",1061,11.930123573149,"Baseline",5
+"Drug",831,8.07734991308999,"Month12",5
+"Ablation",828,6.36631105743424,"Month12",5
+"Ablation",1068,11.7930154271446,"Baseline",7
+"Drug",1061,11.930123573149,"Baseline",7
+"Drug",831,8.07734991308999,"Month12",7
+"Ablation",827,6.37199381969636,"Month12",7
+"Ablation",1009,11.7343904856293,"Baseline",10
+"Drug",1000,11.903,"Baseline",10
+"Drug",783,8.0485312899106,"Month12",10
+"Ablation",785,6.42929936305732,"Month12",10

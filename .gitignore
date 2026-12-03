@@ -1,0 +1,13 @@
+# Never commit participant-level or local BioLINCC extracts
+*.sas7bdat
+*.xpt
+*.RData
+*.rda
+*.rds
+*.csv.bak
+.Rproj.user
+.Rhistory
+.Ruserdata
+.DS_Store
+__pycache__/
+*.pyc

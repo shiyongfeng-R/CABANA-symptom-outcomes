@@ -1,0 +1,21 @@
+     metric published_A published_D released_A released_D delta_A delta_D
+1     death          58          67         57         65      -1      -2
+2     bleed          36          36         34         36      -2       0
+3    arrest           7          11          7         11       0       0
+4    stroke           3           7          3          7       0       0
+5   primary          89         101         87         99      -2      -2
+6 death_cvh         573         637        553        615     -20     -22
+         arm     N      mean    stage min_items
+      <char> <int>     <num>   <char>     <num>
+ 1: Ablation  1069 11.786661 Baseline         5
+ 2:     Drug  1061 11.930124 Baseline         5
+ 3:     Drug   831  8.077350  Month12         5
+ 4: Ablation   828  6.366311  Month12         5
+ 5: Ablation  1068 11.793015 Baseline         7
+ 6:     Drug  1061 11.930124 Baseline         7
+ 7:     Drug   831  8.077350  Month12         7
+ 8: Ablation   827  6.371994  Month12         7
+ 9: Ablation  1009 11.734390 Baseline        10
+10:     Drug  1000 11.903000 Baseline        10
+11:     Drug   783  8.048531  Month12        10
+12: Ablation   785  6.429299  Month12        10

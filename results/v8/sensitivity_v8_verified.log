@@ -1,0 +1,6 @@
+Original randomized: 2204 baseline complete: 2009 12mo window complete: 1257 paired: 1179 
+V7 paired baseline N 785 events 165 HR 1.308283 LCI 1.161316 UCI 1.47385 p 9.879326e-06 
+V8 no baseline requirement N 835 events 185 HR 1.273026 LCI 1.137302 UCI 1.424947 p 2.708051e-05 
+V8 contact-only N 830 events 166 HR 1.259286 LCI 1.117311 UCI 1.419303 p 0.0001584467 
+
+Repeated twice; identical aggregate estimates. No participant-level output.

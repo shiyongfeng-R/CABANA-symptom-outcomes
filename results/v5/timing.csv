@@ -1,0 +1,16 @@
+"metric","value"
+"Symptom day median",370
+"Symptom day Q1",359
+"Symptom day Q3",379
+"ECG signed gap median",0
+"ECG signed gap Q1",0
+"ECG signed gap Q3",0
+"Before",65
+"Same day",707
+"After",13
+"ECG to landmark median",25
+"ECG rate available",780
+"NYHA available",772
+"CAD available",785
+"Prior HF admission",19
+"Scheduled month12 ECG",774

@@ -1,0 +1,9 @@
+Warning messages:
+1: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for '0–4' in 'mbcsToSbcs': - substituted for – (U+2013)
+2: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for '5–9' in 'mbcsToSbcs': - substituted for – (U+2013)
+3: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for '10–40' in 'mbcsToSbcs': - substituted for – (U+2013)
+4: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Two-year Kaplan–Meier risk (%)' in 'mbcsToSbcs': - substituted for – (U+2013)

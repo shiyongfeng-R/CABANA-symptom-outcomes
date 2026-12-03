@@ -1,0 +1,96 @@
+Original randomized: 2204 baseline complete: 2009 12mo window complete: 1257 paired: 1179 
+Paired scores plus contemporaneous documented ECG and later observation: 785 events 165 followup median days 1046 
+                   group   n events
+1     improved/AF_AFL_AT  71     22
+2            improved/SR 449     78
+3 not_improved/AF_AFL_AT  68     19
+4        not_improved/SR 174     43
+All screened rhythm/event tally:
+     rhythm   n events
+1 AF_AFL_AT 145     42
+2        SR 640    123
+Continuous improvement score summary (all eligible): -15|0|4|4.18980891719745|8|28 
+     AGE   gender      arm     base  af_type      htn       dm       hf 
+       0        0        0        0        0        0        0        0 
+  stroke   rhythm improve5     time    event 
+       0        0        0        0        0 
+MAFSI required items: 10 
+Formal complete case: 785 165 
+Analysis of Deviance Table
+ Cox model: response is  Surv(time, event)
+ Model 1: ~ AGE + arm + base + af_type + htn + dm + hf + stroke + strata(gender)
+ Model 2: ~ AGE + arm + base + af_type + htn + dm + hf + stroke + strata(gender) + rhythm
+ Model 3: ~ AGE + arm + base + af_type + htn + dm + hf + stroke + strata(gender) + rhythm + improve5
+   loglik   Chisq Df Pr(>|Chi|)    
+1 -893.30                          
+2 -891.59  3.4128  1  0.0646931 .  
+3 -884.98 13.2232  1  0.0002765 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+                  exp(coef) exp(-coef) lower .95 upper .95
+AGE               1.0093694  0.9907175 0.9900274 1.0290894
+armDrug therapy   0.8635784  1.1579724 0.6272005 1.1890420
+base              1.0578646  0.9453006 1.0281890 1.0883967
+af_typeParoxysmal 0.6888537  1.4516872 0.4902740 0.9678656
+htn               1.9552781  0.5114362 1.2212325 3.1305361
+dm                0.8618088  1.1603502 0.6054326 1.2267499
+hf                1.8522494  0.5398841 1.2476279 2.7498806
+stroke            1.3116465  0.7624006 0.8255997 2.0838386
+rhythmSR          0.7334172  1.3634805 0.5064878 1.0620211
+improve5          0.7726469  1.2942523 0.6740787 0.8856283
+                chisq df          p
+AGE      2.785989e-02  1 0.86743864
+arm      7.295792e-01  1 0.39301962
+base     4.651364e-01  1 0.49523320
+af_type  4.496128e+00  1 0.03397170
+htn      3.733545e+00  1 0.05333009
+dm       2.306827e-01  1 0.63101804
+hf       8.776582e-04  1 0.97636589
+stroke   1.848769e+00  1 0.17392664
+rhythm   5.350437e-01  1 0.46449405
+improve5 3.205680e+00  1 0.07338299
+GLOBAL   1.756233e+01 10 0.06281085
+Holter candidate rows 1338 participants 398 events 87 
+AFIB_COUNT missing 1196 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   1.000   1.000   2.169   1.000  29.000    1196 
+AFIB_TOTAL_EPS_DUR missing 1196 
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+    1.78  4178.40 86351.34 55168.13 86402.62 86403.57     1196 
+AFIB_PERCENT_DUR_BURD missing 1196 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  0.010   5.035 100.000  64.299 100.000 100.000    1196 
+AFLUT_COUNT missing 1285 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   1.000   1.000   4.925   4.000  36.000    1285 
+AFIB_AFLUT_COUNT missing 1264 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   1.000   1.000   5.135   6.000  25.000    1264 
+AFIB_AFLUT_TOTAL_EPS_DUR missing 1264 
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+    1.52  4675.71 46849.96 45770.87 86401.54 86403.53     1264 
+AFIB_AFLUT_PERCENT_DUR_BURD missing 1264 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  0.010   5.657  54.750  53.790 100.000 100.000    1264 
+HOLTER_DATASET_CHUNK_CT missing 0 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.000   4.000   4.000   5.573   4.000 197.000 
+HOLTER_DATASET_CHUNK_IDX missing 0 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.000   1.000   2.000   2.379   3.000  12.000 
+RECORDING_SHUT_DUR missing 0 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+    2.0   596.5  1878.5  4688.4  4558.8 86295.0 
+AF count vs duration availability
+          duration
+count      missing positive
+  missing     1196        0
+  positive       0      142
+AF+flutter count vs combined duration availability
+          duration
+count      missing positive
+  missing     1264        0
+  positive       0       74
+duplicate matched days 2 
+duplicate patient+transmission current 940 
+maximum recording duration discrepancy 7.896667 

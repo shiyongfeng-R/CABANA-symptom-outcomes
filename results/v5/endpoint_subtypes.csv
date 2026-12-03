@@ -1,0 +1,6 @@
+"analysis","N","events","HR","lower","upper","p"
+"First event: Arrhythmic",785,67,1.37190873029875,1.14665452188157,1.6414129350674,0.000549417182537709
+"First event: Nonarrhythmic",785,77,1.23092503753347,1.02557395221121,1.47739365333914,0.025671668943056
+"First event: Death",785,21,NA,NA,NA,NA
+"First event: Unknown",785,0,NA,NA,NA,NA
+"Death or nonarrhythmic admission (allows earlier arrhythmic admission)",785,113,1.2882220401608,1.11528228563498,1.4879784661972,0.000574427556667663
