@@ -1,0 +1,120 @@
+Original randomized: 2204 baseline complete: 2009 12mo window complete: 1257 paired: 1179 
+Paired scores plus contemporaneous documented ECG and later observation: 785 events 165 followup median days 1046 
+                   group   n events
+1     improved/AF_AFL_AT  71     22
+2            improved/SR 449     78
+3 not_improved/AF_AFL_AT  68     19
+4        not_improved/SR 174     43
+All screened rhythm/event tally:
+     rhythm   n events
+1 AF_AFL_AT 145     42
+2        SR 640    123
+Continuous improvement score summary (all eligible): -15|0|4|4.18980891719745|8|28 
+     AGE   gender      arm     base  af_type      htn       dm       hf 
+       0        0        0        0        0        0        0        0 
+  stroke   rhythm improve5     time    event 
+       0        0        0        0        0 
+MAFSI required items: 10 
+Formal complete case: 785 165 
+Analysis of Deviance Table
+ Cox model: response is  Surv(time, event)
+ Model 1: ~ AGE + arm + base + af_type + htn + dm + hf + stroke + strata(gender)
+ Model 2: ~ AGE + arm + base + af_type + htn + dm + hf + stroke + strata(gender) + rhythm
+ Model 3: ~ AGE + arm + base + af_type + htn + dm + hf + stroke + strata(gender) + rhythm + improve5
+   loglik   Chisq Df Pr(>|Chi|)    
+1 -893.30                          
+2 -891.59  3.4128  1  0.0646931 .  
+3 -884.98 13.2232  1  0.0002765 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+                  exp(coef) exp(-coef) lower .95 upper .95
+AGE               1.0093694  0.9907175 0.9900274 1.0290894
+armDrug therapy   0.8635784  1.1579724 0.6272005 1.1890420
+base              1.0578646  0.9453006 1.0281890 1.0883967
+af_typeParoxysmal 0.6888537  1.4516872 0.4902740 0.9678656
+htn               1.9552781  0.5114362 1.2212325 3.1305361
+dm                0.8618088  1.1603502 0.6054326 1.2267499
+hf                1.8522494  0.5398841 1.2476279 2.7498806
+stroke            1.3116465  0.7624006 0.8255997 2.0838386
+rhythmSR          0.7334172  1.3634805 0.5064878 1.0620211
+improve5          0.7726469  1.2942523 0.6740787 0.8856283
+                chisq df          p
+AGE      2.785989e-02  1 0.86743864
+arm      7.295792e-01  1 0.39301962
+base     4.651364e-01  1 0.49523320
+af_type  4.496128e+00  1 0.03397170
+htn      3.733545e+00  1 0.05333009
+dm       2.306827e-01  1 0.63101804
+hf       8.776582e-04  1 0.97636589
+stroke   1.848769e+00  1 0.17392664
+rhythm   5.350437e-01  1 0.46449405
+improve5 3.205680e+00  1 0.07338299
+GLOBAL   1.756233e+01 10 0.06281085
+EGDAT class numeric missing 1 
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max.      NA's 
+   -4.591   175.450   415.692   558.950   873.209 31690.000         1 
+EGTEST class character missing 0 
+z
+    AC finger Holter   loop   <NA> 
+ 31513  19617  25812  16976      0 
+EGMETHOD class character missing 0 
+z
+    1     2     3     4  <NA> 
+16976 19617 31513 25812     0 
+RECORD_STATUS class character missing 0 
+z
+ Current Obsolete     <NA> 
+   93269      649        0 
+PROBLEM class character missing 0 
+z
+       <NA> 
+93918     0 
+CRITICAL_PROBLEM_REC class character missing 0 
+z
+       <NA> 
+93918     0 
+CORR_REC_FL class character missing 0 
+z
+          Y  <NA> 
+93291   627     0 
+RECORDING_DUR class numeric missing 1 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+      6      66     165   22536   69753   86400       1 
+AFIB_PERCENT_DUR_BURD class numeric missing 67456 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+   0.01   89.06   98.45   81.10  100.00  100.00   67456 
+AFIB_AFLUT_PERCENT_DUR_BURD class numeric missing 91160 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+   0.01   54.91   96.89   74.82  100.00  100.00   91160 
+HOLTER_DATASET_CHUNK_CT class numeric missing 0 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.000   2.000   4.000   5.986   5.000 197.000 
+VISIT class character missing 0 
+z
+       <NA> 
+93918     0 
+matched participants 550 
+
+        mg/dL umol/L   <NA> 
+    58   1608    498      0 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+   0.00    0.87    1.04   21.06    1.70  256.00      58 
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+-2556.00   -10.00     0.00   -24.27     0.00   189.00       77 
+
+   1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16 
+2175 1885 1694 1755 1417 1571 1079 1193  799  892  577  625  264  252  140   86 
+  17   18 <NA> 
+  33    7   25 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+ -366.0   153.0   555.0   706.5  1111.0  2967.0      27 
+
+vsCAS  <NA> 
+19254     0 
+
+   1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16 
+ 987    3  952  719  582   88  386  212  163  317  422   23  326  307  344  372 
+  17   18   19   20   21   22   23   24   25   26   27   28   29   30   32   33 
+ 498 1254   60  294   20    2  487    4 1269   77 1140  221  461  442   23  169 
+  34   35   36   37   38   39   40 <NA> 
+ 167  421    4    2  270    2  282 5482 

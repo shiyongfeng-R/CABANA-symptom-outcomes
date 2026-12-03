@@ -1,0 +1,10 @@
+library(ggplot2)
+o<-'manuscript_v6'
+d<-read.csv(file.path(o,'tertiles.csv'));d$label<-factor(c('0–4','5–9','10–40'),levels=c('0–4','5–9','10–40'))
+p<-ggplot(d,aes(label,risk*100))+geom_col(width=.52,fill='#287C85')+geom_errorbar(aes(ymin=lower*100,ymax=upper*100),width=.12,linewidth=.7)+geom_text(aes(y=upper*100+2,label=sprintf('%.1f%%',100*risk)),size=3.8)+scale_y_continuous(limits=c(0,37),expand=c(0,0))+labs(x='Current MAFSI frequency score (points)',y='Two-year Kaplan–Meier risk (%)')+theme_classic(base_size=12)
+ggsave(file.path(o,'Figure_3_tertiles.png'),p,width=6.5,height=4.1,dpi=300)
+ggsave(file.path(o,'Figure_3_tertiles.pdf'),p,width=6.5,height=4.1)
+x<-read.csv(file.path(o,'item_models.csv'));x<-x[grepl('joint',x$analysis)&!grepl('Composite',x$analysis),];x$outcome<-ifelse(grepl('Nonarrhythmic',x$analysis),'Nonarrhythmic admission','Arrhythmic admission');x$item<-factor(ifelse(grepl('palp',x$analysis),'Palpitations',ifelse(grepl('dysp',x$analysis),'Dyspnoea','Fatigue')),levels=c('Fatigue','Dyspnoea','Palpitations'))
+p<-ggplot(x,aes(HR,item,colour=outcome))+geom_vline(xintercept=1,linetype=2,colour='grey50')+geom_point(position=position_dodge(width=.4),size=2.5)+geom_errorbar(aes(xmin=lower,xmax=upper),width=.16,position=position_dodge(width=.4),orientation='y')+scale_x_log10(breaks=c(.5,.75,1,1.5,2,2.5))+scale_colour_manual(values=c('#246B84','#B75A35'))+labs(x='Cause-specific HR per one-point item score (95% CI)',y=NULL,colour=NULL)+theme_classic(base_size=12)+theme(legend.position='bottom')
+ggsave(file.path(o,'Figure_5_items.png'),p,width=6.6,height=3.5,dpi=300)
+ggsave(file.path(o,'Figure_5_items.pdf'),p,width=6.6,height=3.5)

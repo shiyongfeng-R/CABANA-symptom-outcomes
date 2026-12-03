@@ -1,0 +1,5 @@
+"model","N","events","HR","lower","upper"
+"Matched spot ECG",310,66,1.30108379434789,1.08423301043534,1.56130557142418
+"Additional indicator of positive AF duration reported and recording hours",310,66,1.30120360327786,1.08361359114758,1.56248577077204
+"Reduced matched spot ECG",310,66,1.31745874529559,1.09407166357466,1.58645690528607
+"Reduced plus positive AF report indicator and recording hours",310,66,1.31908465045373,1.09519810333854,1.58873934291756

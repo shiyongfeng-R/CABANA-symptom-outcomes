@@ -1,0 +1,7 @@
+"metric","published_A","published_D","released_A","released_D","delta_A","delta_D"
+"death",58,67,57,65,-1,-2
+"bleed",36,36,34,36,-2,0
+"arrest",7,11,7,11,0,0
+"stroke",3,7,3,7,0,0
+"primary",89,101,87,99,-2,-2
+"death_cvh",573,637,553,615,-20,-22
